@@ -21,9 +21,9 @@ An independent, non-clinical, open-source knowledge base helping international p
 |---|---|---|---|---|---|
 | 01 | Choosing the Right Department, Booking Windows & MRI/CT Wait-Time Comparison | [Read EN](./en/01-how-to-choose-hospital-department-and-book.md) | [Читать RU](./ru/01-kak-vybrat-otdelenie-i-zapisatsya-v-bolnicu-kitaya.md) | [Ler PT](./pt/01-como-escolher-departamento-e-agendar-hospital-na-china.md) | [Leer ES](./es/01-como-elegir-departamento-y-pedir-cita-en-china.md) |
 | 02 | Fudan China Hospital Specialty Rankings Explained: Shortlisting by Specialty | [Read EN](./en/02-fudan-china-hospital-specialty-rankings-guide.md) | [Читать RU](./ru/02-reiting-bolnic-kitaya-fudan-vybor-specialnosti.md) | [Ler PT](./pt/02-ranking-hospitais-china-fudan-especialidades.md) | [Leer ES](./es/02-ranking-hospitales-china-fudan-especialidades.md) |
+| 03 | Dental Implants in China: 4,500 CNY Benchmark Truth & Two-Stage Trip Planning | [Read EN](./en/03-dental-implants-in-china-cost-and-two-trip-guide.md) | [Читать RU](./ru/03-implantaciya-zubov-v-kitae-smeta-i-etapy.md) | [Ler PT](./pt/03-implantes-dentarios-na-china-orcamento-e-etapas.md) | [Leer ES](./es/03-implantes-dentales-en-china-presupuesto-y-viajes.md) |
 
 ### Upcoming Batches (Scheduled)
-- **03**: *Dental Implants in China: Why the 4,500 CNY Headline Isn't All-Inclusive & How to Plan Two-Stage Visits*
 - **04**: *Cancer Treatment & Second Opinions in China: Pathology Translation, DICOM Files & Home-Country Follow-Up*
 - **05**: *Public Hospital International Departments vs. Private Foreign Hospitals: Honest Trade-Offs on Cost, English & Depth*
 
